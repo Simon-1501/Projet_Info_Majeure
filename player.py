@@ -100,7 +100,7 @@ class Player:
         case_actuelle = grille[y][x]
 
         # Inflige 1 dégât si le joueur marche dans le feu (bombe ou laser) et n'est pas invincible
-        if case_actuelle.current_state == Tile.fire:
+        if case_actuelle.current_state == Tile.fire or case_actuelle.current_state == Tile.fire_laser:
             if self.damage_timer <= 0:
                 self.take_damages(1)
 

@@ -284,7 +284,7 @@ while running:
 
         if (not vivant and nb_active_AI >= 5) or keys[pygame.K_b]: #si toutes les ia sont éliminé on passe au boss et on réinitialise le joueur
             state = 'boss'
-            players = [Player(1, 'Joueur 1', 3, player1_boss_pos[0], player1_boss_pos[1], pygame.K_z, pygame.K_s, pygame.K_q, pygame.K_d, pygame.K_SPACE)]
+            players = [Player(1, 'Joueur 1', players[0].vie, player1_boss_pos[0], player1_boss_pos[1], pygame.K_z, pygame.K_s, pygame.K_q, pygame.K_d, pygame.K_SPACE)]
             boss = AI('boss',3,boss_pos[0], boss_pos[1],0)
             
 
